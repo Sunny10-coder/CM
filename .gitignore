@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.pgdata/
+.pgtest/
+.env
+.env.local
+*.log
+.vite/
+playwright-report/
+test-results/
+docs/screenshots/*.tmp.png
