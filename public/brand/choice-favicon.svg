@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="fr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E9574F"/>
+      <stop offset="1" stop-color="#BE2638"/>
+    </linearGradient>
+    <linearGradient id="fp" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8A4B95"/>
+      <stop offset="1" stop-color="#4A2064"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#FFF9F2"/>
+  <circle cx="32" cy="32" r="21" fill="none" stroke="url(#fr)" stroke-width="6" stroke-linecap="round" stroke-dasharray="82 132" transform="rotate(118 32 32)"/>
+  <circle cx="32" cy="32" r="21" fill="none" stroke="url(#fp)" stroke-width="6" stroke-linecap="round" stroke-dasharray="39 132" transform="rotate(-34 32 32)"/>
+  <path d="M21 34c5-8 10.5-12 17.5-10.5 3.5.7 6.3 3.5 7 7-4.9-2.1-9.8-1.4-14.7 2.1-2.8 2.1-5.6 3.5-9.8 4.2z" fill="url(#fp)"/>
+  <path d="M21 40c4.9 4.2 10.5 4.9 16.1 2.8 4.2-1.4 7-4.2 8.4-7.7-4.2 2.8-9.1 4.2-14 4.2-4.2 0-7 0-10.5.7z" fill="url(#fr)"/>
+  <circle cx="37.5" cy="26.5" r="3.7" fill="url(#fr)"/>
+  <circle cx="29.8" cy="29.2" r="2.2" fill="url(#fp)"/>
+</svg>
